@@ -1,0 +1,27 @@
+# Configuration for College Football Calendar Sync
+calendars:
+  top_25_games:
+    calendar_id: "c_7d817f5a24cd210355c71f80742667def1a868501b499ce55f1457135f80c824@group.calendar.google.com"
+    name: "College Football Top 25 Games"
+    description: "Games featuring at least one top 25 team"
+
+  top_25_matchups:
+    calendar_id: "c_6d564389fe1f2803d465f8b77276ac2a1159f408489e7bcc117c16d3b62622c6@group.calendar.google.com"
+    name: "College Football Top 25 Matchups"
+    description: "Games featuring two top 25 teams"
+
+
+
+# Google Calendar API settings
+google_calendar:
+  application_name: "College Football Calendar Sync"
+
+# ESPN API settings
+espn_api:
+  base_url: "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard"
+  weeks: 16  # Total weeks in season
+
+# Game event settings
+event:
+  duration_hours: 3.5  # Default game duration
+  timezone: "America/New_York"  # Eastern Time

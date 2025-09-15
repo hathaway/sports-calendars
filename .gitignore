@@ -1,0 +1,22 @@
+# Environment variables
+.env.local
+.env.production
+.env.development
+
+# Google credentials
+credentials.json
+service-account-key.json
+*.json
+
+# Token files (legacy)
+token.yaml
+
+# Ruby
+Gemfile.lock
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+source 'https://rubygems.org'
+
+gem 'google-apis-calendar_v3', '~> 0.31'
+gem 'googleauth', '~> 1.8'
+gem 'dotenv', '~> 3.0'
+gem 'net-http'
+gem 'json'
+gem 'time'
+gem 'tzinfo'
+gem 'tzinfo-data'
