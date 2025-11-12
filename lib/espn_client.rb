@@ -1,6 +1,7 @@
 require 'net/http'
 require 'json'
 require 'uri'
+require 'openssl'
 
 class ESPNClient
   BASE_URL = 'https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard'
@@ -14,6 +15,13 @@ class ESPNClient
     
     http = Net::HTTP.new(uri.host, uri.port)
     http.use_ssl = true
+    http.verify_mode = OpenSSL::SSL::VERIFY_PEER
+    
+    # Set up certificate store with default paths
+    # This resolves CRL verification issues with OpenSSL 3.x
+    store = OpenSSL::X509::Store.new
+    store.set_default_paths
+    http.cert_store = store
     
     request = Net::HTTP::Get.new(uri)
     request['User-Agent'] = 'College Football Calendar Sync/1.0'
